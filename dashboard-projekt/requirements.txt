@@ -1,0 +1,7 @@
+streamlit>=1.67
+streamlit-folium>=0.20
+folium>=0.16
+plotly>=5.20
+pandas>=2.0
+requests>=2.31
+openai>=1.40

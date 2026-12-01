@@ -1,0 +1,18 @@
+# BuDiChan look: dark aubergine theme with the colors of the Progress Pride flag.
+[theme]
+base = "dark"
+primaryColor = "#b46bff"
+backgroundColor = "#100c18"
+secondaryBackgroundColor = "#1b1428"
+textColor = "#f4efff"
+borderColor = "#2e2442"
+baseRadius = "0.9rem"
+chartCategoricalColors = ["#ff5a6e", "#ff9f45", "#ffd84d", "#3fd68a", "#5b8cff", "#b46bff", "#f7a8c4", "#5bcefa"]
+
+[theme.sidebar]
+backgroundColor = "#0d0a14"
+secondaryBackgroundColor = "#191225"
+
+[client]
+# Hide Streamlit's "Deploy" button and developer menu.
+toolbarMode = "viewer"
